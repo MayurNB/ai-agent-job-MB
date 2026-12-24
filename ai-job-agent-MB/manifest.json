@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Universal AI Job Agent",
+  "version": "1.0.0",
+  "description": "Auto-parses your resume, tailors JD-specific PDFs, autofills any job portal, learns as you apply, and tracks all applications.",
+  "permissions": ["storage", "unlimitedStorage", "activeTab", "scripting"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "all_frames": true
+    }
+  ]
+}
